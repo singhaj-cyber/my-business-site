@@ -1,2 +1,2 @@
 # my-business-site
-A showcase my abilities for website creation.
+To showcase my abilities for website creation.
